@@ -15,9 +15,3 @@ brew tap stackhawk/cli
 ```sh
 brew install hawk
 ```
-
-### HawkOp
-
-```sh
-brew install hawkop
-```

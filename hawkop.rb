@@ -2,6 +2,7 @@ class Hawkop < Formula
   desc "CLI companion for the StackHawk AppSec Intelligence Platform"
   homepage "https://www.stackhawk.com/"
   license "MIT"
+  disable! date: "2026-12-30", because: "is no longer published: `hawkop` is now `hawk op`"
 
   on_macos do
     on_intel do
